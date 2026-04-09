@@ -1,3 +1,20 @@
+# IEXFY — Painel de Oportunidades Comerciais
+
+Aplicação fullstack desenvolvida como parte do teste técnico para a vaga de Desenvolvedor Júnior.
+O projeto consiste em uma API REST em Node.js e uma interface em React para acompanhamento de oportunidades comerciais.
+
+---
+
+## Estrutura do Repositório
+
+```
+repositorio/
+├── backend/    # API REST com Node.js e Express
+├── frontend/   # Interface com React + Vite + Tailwind
+├── logica/     # Exercícios de lógica em JavaScript
+└── README.md
+```
+
 ---
 
 ## Como Rodar o Projeto
